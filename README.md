@@ -4,7 +4,7 @@ I build AI tools for small businesses in Miami. My partner Mark Caraher and I ru
 
 ## What happens when two people book the same time?
 
-We built a bilingual AI receptionist that shares a schedule with our website. We wanted someone speaking Spanish on a call to see the same openings as someone booking online in English.
+We built a bilingual AI receptionist that shares a schedule with our website. We wanted someone speaking Spanish on a call to hear the same openings as someone booking online in English.
 
 In our pilot, two scripted calls with a live AI model each produced one reservation and one test invitation. In 12 separate tests, the website and the voice assistant tried to book the same slot at the same moment. Each time the scheduler accepted exactly one reservation.
 
@@ -14,6 +14,9 @@ The harder part was catching what the booking count missed. When a caller switch
 
 | Project | What you can explore |
 | --- | --- |
+| [Satori Core](https://github.com/ehoyos007/satori-core-showcase) | How a team can keep track of a customer conversation and its next step. |
+| [AI Receptionist](https://github.com/ehoyos007/ai-receptionist-showcase) | How voice and web bookings can share one schedule. |
+| [Satori Dialer](https://github.com/ehoyos007/satori-dialer-showcase) | How a team can review a call and prepare a follow-up in the browser. |
 | [Operators Academy](https://github.com/ehoyos007/OperatorsAcademy) | Learning materials for building AI workflows with Claude and n8n. |
 | [Idealist](https://github.com/ehoyos007/idealist-prd) | How a spoken idea can become a structured product brief. |
 | [Voice Commander](https://github.com/ehoyos007/claude-voice-commander) | Managing coding sessions by phone with a Raspberry Pi. |
